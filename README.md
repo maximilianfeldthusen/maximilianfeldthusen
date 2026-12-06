@@ -39,5 +39,4 @@ Here are some ideas to get you started:
 ---
 
 
-- 📫 How to reach me: ...
-mafeforge.throbbing094@passmail.net
+- :mailbox:How to reach me:<a href="mailto: mafeforge.throbbing094@passmail.net"> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" alt="Python" height="20" style="vertical-align:top; margin:4px"></a>
