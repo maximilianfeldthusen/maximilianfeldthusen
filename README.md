@@ -34,12 +34,8 @@ Here are some ideas to get you started:
 
 ---
 
-- :mailbox:How to reach me:<a href="mailto: mafeforge.throbbing094@passmail.net"> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" alt="Python" height="20" style="vertical-align:top; margin:4px"></a>
 
----
-
-
-- :mailbox:How to reach me:<a href="mailto: mafeforge.throbbing094@passmail.net"> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" alt="Python" height="20" style="vertical-align:top; margin:4px"></a>
+++ - 📫 You can reach me: [emmysteven](mailto:   mafeforge.throbbing094@passmail.net)
 
 
 mafeforge.throbbing094@passmail.net
