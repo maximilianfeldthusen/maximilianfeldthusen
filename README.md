@@ -38,6 +38,4 @@ Here are some ideas to get you started:
 - 📫 You can reach me: [maximilian](mailto:mafeforge.throbbing094@passmail.net)
 
 
-mafeforge.throbbing094@passmail.net
-
 
