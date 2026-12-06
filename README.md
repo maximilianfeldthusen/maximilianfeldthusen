@@ -38,4 +38,9 @@ Here are some ideas to get you started:
 - 📫 You can reach me: | Email |mailto:mafeforge.throbbing094@passmail.net |
 
 
+---
+
+
+
+[Reach Me](mailto:email@domain.com?subject=Your%20Subject&body=Body%20text)
 
