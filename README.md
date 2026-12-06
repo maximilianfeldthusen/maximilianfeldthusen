@@ -32,11 +32,6 @@ Here are some ideas to get you started:
 <img src="https://komarev.com/ghpvc/?username=konfeldt&style=flat-square&color=blue" alt=""/>
 
 
----
-
-
-- 📫 You can reach me: | Email |mailto:mafeforge.throbbing094@passmail.net |
-
 
 ---
 
@@ -44,3 +39,6 @@ Here are some ideas to get you started:
 
 [Reach Me] (mailto:mafeforge.throbbing094@passmail.net)
 
+
+
+---
