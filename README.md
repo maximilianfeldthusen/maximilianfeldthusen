@@ -35,7 +35,7 @@ Here are some ideas to get you started:
 ---
 
 
-++ - 📫 You can reach me: [emmysteven](mailto:   mafeforge.throbbing094@passmail.net)
+++ - 📫 You can reach me: [emmysteven](mailto:mafeforge.throbbing094@passmail.net)
 
 
 mafeforge.throbbing094@passmail.net
